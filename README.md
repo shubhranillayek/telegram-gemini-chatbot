@@ -178,6 +178,8 @@ MIT — see [LICENSE](LICENSE). Use it, change it, build on it.
 
 **Shubhranil Layek** — developer, Durgapur, India.
 Portfolio: [shubhranillayek.github.io](https://shubhranillayek.github.io/)
+
+Keeping a bot like this online: [How to Keep a Telegram Bot Online 24x7 for Free](https://shubhranillayek.github.io/blog/keep-telegram-bot-online-24x7-free/)
 · GitHub: [github.com/shubhranillayek](https://github.com/shubhranillayek)
 
 I also build Telegram bots to order — FAQ and support bots, alert bots,
